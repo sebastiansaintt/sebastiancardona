@@ -100,7 +100,7 @@ const messages = {
     interactiveChapters: 'Interactive Chapters & Highlights',
     jumpToChapter: 'Click to jump to this moment in video',
     demoComingSoonTitle: 'System Architecture & Repository Available',
-    demoComingSoonDesc: 'Explore the project details below or inspect the source code and test suites on GitHub. You can also watch the full interactive video walkthrough of VEYRA.',
+    demoComingSoonDesc: 'Explore the project details below or inspect the source code and test suites on GitHub. You can also watch the interactive video walkthroughs of Maestro and VEYRA.',
     exploreOtherProjects: 'Other Projects',
     shareDemo: 'Share Project',
     demoLinkCopied: 'Project link copied to clipboard!',
@@ -109,7 +109,10 @@ const messages = {
       {
         id: 1,
         slug: 'maestro',
-        hasDemo: false,
+        hasDemo: true,
+        demoBadge: 'WhatsApp AI + CRM Demo',
+        videoKey: 'maestro',
+        videoOrientation: 'portrait',
         num: '01',
         badge: 'WhatsApp AI Sales Assistant + Web CRM',
         title: 'Maestro — AI Sales Assistant for WhatsApp + Web CRM',
@@ -122,7 +125,15 @@ const messages = {
         ],
         github_link: 'https://github.com/sebastiansaintt/maestro',
         technologies: ['Python', 'FastAPI', 'SQLite', 'React', 'Gemini API', 'Docker', 'pytest'],
-        preview: '/maestro.png'
+        preview: '/maestro.png',
+        demoDescription: 'Product walkthrough of Maestro (WhatsApp AI Sales Assistant + Web CRM): 24/7 bilingual responses (ES/EN) with message debouncing and voice note transcription, official price protection, payment receipt detection with automatic bot pause, live CRM queue, and one-click human confirmation.',
+        chapters: [
+          { time: '00:00', seconds: 0, title: '24/7 Bilingual WhatsApp & Voice Notes', desc: 'Debounces consecutive messages in Spanish and transcribes English voice notes simultaneously.' },
+          { time: '00:10', seconds: 10, title: 'Pricing Guardrails & Auto-Pause', desc: 'Protects official rates, verifies payment receipts, and pauses the bot to notify an advisor.' },
+          { time: '00:21', seconds: 21, title: 'Live Centralized CRM Dashboard', desc: 'Tracks all active conversations, qualified leads (5/5), and chats awaiting human review.' },
+          { time: '00:29', seconds: 29, title: 'Auto-Filled Lead Sheet & 1-Click Close', desc: 'Advisor reviews the pre-filled reservation card and confirms directly to WhatsApp.' },
+          { time: '00:38', seconds: 38, title: 'Key Impact & Summary', desc: '24/7 ES/EN coverage, verified pricing, and 80% less operational workload.' }
+        ]
       },
       {
         id: 2,
@@ -130,6 +141,7 @@ const messages = {
         hasDemo: true,
         demoBadge: 'Full PWA Walkthrough',
         videoKey: 'car-inspection',
+        videoOrientation: 'landscape',
         num: '02',
         badge: 'Offline-First PWA for Fleet Inspection',
         title: 'VEYRA — Offline-First PWA for Vehicle Fleet Inspection',
@@ -297,7 +309,7 @@ const messages = {
     interactiveChapters: 'Capítulos Interactivos y Puntos Clave',
     jumpToChapter: 'Clic para saltar a este momento del video',
     demoComingSoonTitle: 'Arquitectura del Sistema y Repositorio Disponibles',
-    demoComingSoonDesc: 'Explora abajo los detalles del proyecto o revisa el código fuente y las pruebas en GitHub. También puedes ver la demostración en video interactiva de VEYRA.',
+    demoComingSoonDesc: 'Explora abajo los detalles del proyecto o revisa el código fuente y las pruebas en GitHub. También puedes ver las demostraciones en video interactivas de Maestro y VEYRA.',
     exploreOtherProjects: 'Otros Proyectos',
     shareDemo: 'Compartir Proyecto',
     demoLinkCopied: '¡Enlace del proyecto copiado al portapapeles!',
@@ -306,7 +318,10 @@ const messages = {
       {
         id: 1,
         slug: 'maestro',
-        hasDemo: false,
+        hasDemo: true,
+        demoBadge: 'Demo WhatsApp IA + CRM',
+        videoKey: 'maestro',
+        videoOrientation: 'portrait',
         num: '01',
         badge: 'Asistente con IA por WhatsApp + CRM Web',
         title: 'Maestro — Asistente de ventas con IA por WhatsApp + CRM web',
@@ -319,7 +334,15 @@ const messages = {
         ],
         github_link: 'https://github.com/sebastiansaintt/maestro',
         technologies: ['Python', 'FastAPI', 'SQLite', 'React', 'Gemini API', 'Docker', 'pytest'],
-        preview: '/maestro.png'
+        preview: '/maestro.png',
+        demoDescription: 'Demostración de Maestro (Asistente de Ventas con IA por WhatsApp + CRM Web): atención 24/7 bilingüe (ES/EN) con agrupación de mensajes y transcripción de notas de voz, protección de tarifas oficiales, detección de comprobante con pausa automática del bot, panel CRM en vivo y cierre humano en un clic.',
+        chapters: [
+          { time: '00:00', seconds: 0, title: 'WhatsApp 24/7 Bilingüe y Notas de Voz', desc: 'Agrupa mensajes seguidos en español y transcribe notas de voz en inglés en simultáneo.' },
+          { time: '00:10', seconds: 10, title: 'Tarifas Oficiales y Pausa Automática', desc: 'Cuida precios verificados, recibe comprobantes de pago y pausa el bot avisando al asesor.' },
+          { time: '00:21', seconds: 21, title: 'Panel Central CRM en Vivo', desc: 'Visualiza chats activos, clientes calificados (5/5) y conversaciones esperando asesor.' },
+          { time: '00:29', seconds: 29, title: 'Ficha Lista y Cierre en un Clic', desc: 'El asesor abre la ficha ya completa y confirma la reserva directo al WhatsApp del cliente.' },
+          { time: '00:38', seconds: 38, title: 'Resumen e Impacto Operativo', desc: 'Atención 24/7 ES/EN, pagos seguros y 80% menos carga operativa.' }
+        ]
       },
       {
         id: 2,
@@ -327,6 +350,7 @@ const messages = {
         hasDemo: true,
         demoBadge: 'Recorrido Completo PWA',
         videoKey: 'car-inspection',
+        videoOrientation: 'landscape',
         num: '02',
         badge: 'App Web (PWA) Offline para Inspección Vehicular',
         title: 'VEYRA — App web (PWA) offline para inspección vehicular',
