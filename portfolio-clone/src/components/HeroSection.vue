@@ -10,8 +10,8 @@ const copied = ref(false)
 // Role switcher carousel
 const roles = computed(() => {
   return locale.value === 'es'
-    ? ['Ingeniero y Desarrollador Backend', 'FastAPI & Node / Express', 'PostgreSQL (ORM) & Redis', 'Docker & GCP', 'React & React Native']
-    : ['Backend Engineer & Developer', 'FastAPI & Node / Express', 'PostgreSQL (ORM) & Redis', 'Docker & GCP', 'React & React Native']
+    ? ['Full Stack Developer | AI Automation', 'Python · FastAPI · Node / Express', 'React · TypeScript · React Native · PWA', 'Agentes de IA (Gemini) & Guardrails', 'PostgreSQL · Redis · Docker · Render']
+    : ['Full Stack Developer | AI Automation', 'Python · FastAPI · Node / Express', 'React · TypeScript · React Native · PWA', 'AI Agents (Gemini) & Guardrails', 'PostgreSQL · Redis · Docker · Render']
 })
 
 const activeRoleIndex = ref(0)

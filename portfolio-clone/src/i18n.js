@@ -5,10 +5,10 @@ const messages = {
   en: {
     name: 'Sebastián Cardona',
     fullName: 'SEBASTIAN JOSE CARDONA RAMIREZ',
-    role: 'Backend Engineer & Developer',
-    subtitle: 'Software Engineer | Backend Engineer & Developer',
-    tagline: 'Software Engineer with a solid focus on backend engineering and development for web, mobile, and IoT environments. A well-rounded professional focused on process optimization, scalable solutions, and pre-code planning.',
-    bio: 'Software Engineer with a solid focus on backend engineering and development for web, mobile, and IoT environments. Proven experience developing multi-tenant AI platforms, offline PWAs, and real-time IoT pipelines with Docker.',
+    role: 'Full Stack Developer | AI Automation',
+    subtitle: 'Software Engineer | Full Stack Developer & AI Automation',
+    tagline: 'Software Engineer who designs and deploys complete systems: gathering requirements, modeling business rules and architecture, and building secure APIs, web/PWA interfaces, and deterministic AI agents ready for production with Docker.',
+    bio: 'Full Stack Developer | AI Automation, Software Engineer. I design and deploy complete systems: secure APIs, offline-first web/PWA interfaces, real-time IoT pipelines, and deterministic AI agents ready for production with Docker.',
     statusBadge: 'Research Assistant (Mobile Development) @ UAN',
     statusBadgeDetail: 'Research Assistant in Mobile Development (React Native)',
     locationText: 'Santa Marta, Colombia · Remote & Relocation',
@@ -29,10 +29,12 @@ const messages = {
     openGithub: 'View Repository on GitHub',
 
     // Stack Layers
+    layerLanguages: 'Languages',
+    layerBackend: 'Backend & Data',
     layerFrontend: 'Frontend & Mobile',
-    layerBackend: 'Backend & APIs',
+    layerAI: 'AI & Automation',
+    layerCloud: 'DevOps & Quality',
     layerData: 'Databases & Cache',
-    layerCloud: 'Cloud & DevOps',
     layerQuality: 'Testing & Observability',
 
     catBackend: 'Backend & APIs',
@@ -55,14 +57,14 @@ const messages = {
     cmdClose: 'Close',
 
     // About Section (Aligned directly with CV)
-    aboutP1: 'Software Engineer with a solid focus on backend engineering and development for web, mobile, and IoT environments. A well-rounded professional who focuses on process optimization, building scalable solutions, and pre-code planning.',
-    aboutP2: 'Proven experience developing multi-tenant platforms with AI and commercial channel integration, offline-ready PWAs for field operations, and real-time IoT telemetry pipelines, encompassing secure API construction, database design with ORMs, and automated Docker deployments.',
-    aboutP3: 'Currently working as a Mobile Development Research Assistant (React Native) at Universidad Antonio Nariño, teaching live coding sessions and promoting interface usability principles alongside clean, modular code.',
+    aboutP1: 'Full Stack Developer | AI Automation, Software Engineer. I design and deploy end-to-end systems: gathering requirements, modeling business rules and system architecture, and building secure APIs, web/PWA interfaces, and AI agents with deterministic control, ready for production with Docker.',
+    aboutP2: 'Hands-on experience building multi-tenant conversational AI agents for WhatsApp with deterministic business gates and guardrails, offline-first PWAs with state machines and immutable audit logs, and real-time IoT telemetry pipelines over MQTT and WebSockets.',
+    aboutP3: 'Currently working as a Mobile Development Research Assistant at Universidad Antonio Nariño (UAN), teaching React Native and JavaScript in live coding sessions and reviewing interfaces using usability principles alongside clean, modular code.',
 
     // Technical Approach & Best Practices
-    principlesTitle: 'Technical Approach & Best Practices',
-    principlesP1: 'Pre-code planning: in-depth requirements analysis before implementation, applying clear layered architectures (routers, business logic, persistence) to ensure modular, maintainable code.',
-    principlesP2: 'Applied engineering standards: secure REST APIs, relational database modeling with ORMs, rate limiting with Redis, structured logging, and reproducible environments using Docker.',
+    principlesTitle: 'Engineering & System Design',
+    principlesP1: 'Requirements & architecture first: requirements elicitation, business-rule modeling, UML/architecture and security diagrams, and layered backends (domain, repositories, routers) backed by TDD with pytest.',
+    principlesP2: 'Production-grade standards: deterministic AI guardrails and automated agent evaluations, JWT auth in httpOnly cookies with Argon2id, relational modeling with SQLAlchemy 2.0 & PostgreSQL, Redis, and reproducible Docker deployments.',
 
     // Experience Items (Direct from CV)
     experience: [
@@ -71,16 +73,16 @@ const messages = {
         title: 'Research Assistant, Mobile Development',
         company: 'Universidad Antonio Nariño (UAN)',
         companyUrl: 'https://www.uan.edu.co/',
-        description: 'Teach React Native and JavaScript in practical live-coding sessions to groups of 8 to 12 students. Review user interfaces based on usability principles (Apple HIG, Don Norman, Gestalt) and promote clean, modular code in research projects.',
+        description: 'Teach React Native and JavaScript in live coding sessions to groups of 8 to 12 students. Review user interfaces with usability principles (Apple HIG, Don Norman, Gestalt) and promote clean, modular code.',
         technologies: ['React Native', 'JavaScript', 'Apple HIG', 'Don Norman', 'Gestalt', 'Clean Code']
       },
       {
         period: 'Feb 2022 — Jul 2026',
         title: 'B.S. in Software Engineering',
-        company: 'Universidad Cooperativa de Colombia (UCC)',
+        company: 'Universidad Cooperativa de Colombia',
         companyUrl: 'https://www.ucc.edu.co/',
-        description: 'Software Engineering undergraduate degree in Santa Marta, Colombia. Academic focus on backend development, databases, distributed systems, IoT, and web & mobile development.',
-        technologies: ['Backend Development', 'PostgreSQL', 'FastAPI', 'Distributed Systems', 'IoT', 'Docker']
+        description: 'Software Engineering degree in Santa Marta, Colombia. Focus on requirements engineering, business-rule modeling, system architecture, full-stack web/mobile development, IoT, and AI automation.',
+        technologies: ['Software Engineering', 'System Design', 'UML', 'FastAPI', 'PostgreSQL', 'Docker']
       }
     ],
 
@@ -110,29 +112,29 @@ const messages = {
         id: 1,
         slug: 'maestro',
         hasDemo: true,
-        demoBadge: 'WhatsApp AI + CRM Demo',
+        demoBadge: 'WhatsApp AI Agent Demo',
         videoKey: 'maestro',
         videoOrientation: 'portrait',
         num: '01',
-        badge: 'WhatsApp AI Sales Assistant + Web CRM',
-        title: 'Maestro — AI Sales Assistant for WhatsApp + Web CRM',
-        subtitle: 'Python · FastAPI · SQLite · React · Gemini API · Docker · pytest (2026)',
-        description: 'Automated customer service and quoting for travelers via WhatsApp for multiple tourism agencies, featuring fast response times and a web CRM for human oversight or intervention. Debounces message bursts to significantly reduce AI token usage, transcribes voice notes, and isolates agency data with built-in security and automated tests.',
+        badge: 'Multi-Tenant WhatsApp AI Sales Assistant',
+        title: 'Maestro — Multi-Tenant AI Assistant for WhatsApp Sales',
+        subtitle: 'Python · FastAPI · Gemini · Docker (2026)',
+        description: 'Designed the architecture of a 24/7 bilingual (ES/EN) conversational agent for tourism agencies, featuring voice note transcription, human advisor handoff, and deterministic business gates & guardrails that anchor prices, policies, and payment details to the official catalog to prevent hallucinations and fraud.',
         bullet_points: [
-          'Automated customer service and quoting for travelers via WhatsApp for multiple tourism agencies, with fast response times and a CRM for human takeover or monitoring.',
-          'Significantly reduced AI consumption by grouping consecutive messages before processing, adding voice note transcription.',
-          'Isolated data per agency, protected the bot with defensive security layers, and validated the system with automated testing.'
+          'Designed the architecture of a 24/7 (ES/EN) conversational agent for tourism agencies, with voice note transcription and seamless handoff to a human advisor.',
+          'Implemented deterministic business gates and guardrails anchoring prices, policies, and payment details to the official catalog, preventing hallucinations and fraud.',
+          'Multi-tenant isolation, message debouncer, metrics dashboard, and automated agent evaluations; built with TDD and use-case, architecture, and security diagrams.'
         ],
         github_link: 'https://github.com/sebastiansaintt/maestro',
-        technologies: ['Python', 'FastAPI', 'SQLite', 'React', 'Gemini API', 'Docker', 'pytest'],
+        technologies: ['Python', 'FastAPI', 'Gemini', 'WhatsApp API', 'Guardrails', 'Docker', 'pytest'],
         preview: '/maestro.png',
-        demoDescription: 'Product walkthrough of Maestro (WhatsApp AI Sales Assistant + Web CRM): 24/7 bilingual responses (ES/EN) with message debouncing and voice note transcription, official price protection, payment receipt detection with automatic bot pause, live CRM queue, and one-click human confirmation.',
+        demoDescription: 'Product walkthrough of Maestro (Multi-Tenant WhatsApp AI Sales Assistant): 24/7 bilingual responses (ES/EN) with message debouncing and voice note transcription, deterministic pricing guardrails, payment receipt detection with automatic bot pause, metrics dashboard, and human handoff.',
         chapters: [
           { time: '00:00', seconds: 0, title: '24/7 Bilingual WhatsApp & Voice Notes', desc: 'Debounces consecutive messages in Spanish and transcribes English voice notes simultaneously.' },
-          { time: '00:10', seconds: 10, title: 'Pricing Guardrails & Auto-Pause', desc: 'Protects official rates, verifies payment receipts, and pauses the bot to notify an advisor.' },
-          { time: '00:21', seconds: 21, title: 'Live Centralized CRM Dashboard', desc: 'Tracks all active conversations, qualified leads (5/5), and chats awaiting human review.' },
-          { time: '00:29', seconds: 29, title: 'Auto-Filled Lead Sheet & 1-Click Close', desc: 'Advisor reviews the pre-filled reservation card and confirms directly to WhatsApp.' },
-          { time: '00:38', seconds: 38, title: 'Key Impact & Summary', desc: '24/7 ES/EN coverage, verified pricing, and 80% less operational workload.' }
+          { time: '00:10', seconds: 10, title: 'Deterministic Guardrails & Auto-Pause', desc: 'Anchors official rates and payment details to the catalog, verifies receipts, and hands off to an advisor.' },
+          { time: '00:21', seconds: 21, title: 'Multi-Tenant Metrics & Live Queue', desc: 'Tracks active conversations, qualified leads (5/5), and chats awaiting human handoff.' },
+          { time: '00:29', seconds: 29, title: 'Auto-Filled Lead Sheet & 1-Click Close', desc: 'Advisor reviews the pre-filled reservation card and confirms directly on WhatsApp.' },
+          { time: '00:38', seconds: 38, title: 'Key Impact & Summary', desc: '24/7 ES/EN coverage, deterministic catalog grounding, and reduced operational workload.' }
         ]
       },
       {
@@ -143,25 +145,25 @@ const messages = {
         videoKey: 'car-inspection',
         videoOrientation: 'landscape',
         num: '02',
-        badge: 'Offline-First PWA for Fleet Inspection',
-        title: 'VEYRA — Offline-First PWA for Vehicle Fleet Inspection',
-        subtitle: 'Python · FastAPI · PostgreSQL · Redis · React · TypeScript · Gemini AI · Docker (2026)',
-        description: 'Digitalized paper-based vehicle fleet technical inspections with automated Excel exports and Gmail alerts. Operates offline and synchronizes reliably upon reconnection without duplicate data; the audit history is strictly immutable and never overwritten, with AI voice dictation to fill forms by speaking.',
+        badge: 'Offline-First Vehicle Inspection PWA',
+        title: 'VEYRA (car_checking) — Offline-First Vehicle Inspection PWA',
+        subtitle: 'React · TypeScript · FastAPI · PostgreSQL · Redis · Docker (2026)',
+        description: 'Digitalized a paper-based inspection form into a standardized workflow with a state machine, full traceability, and historical immutability via an audit log. Supports offline field operation (Service Worker, IndexedDB), automated Excel reports, and JWT auth in httpOnly cookies with Argon2id.',
         bullet_points: [
-          'Digitalized paper-based technical vehicle inspections with automated Excel exports and Gmail alerts.',
-          'Works offline and synchronizes reliably upon reconnection without data duplication; audit history is immutable and never overwritten.',
-          'Integrated AI voice dictation to fill inspection forms by speaking, protected by role-based access control.'
+          'Digitalized a paper inspection format into a standardized workflow with a state machine, traceability, and historical immutability through an audit log.',
+          'Offline operation (Service Worker, IndexedDB) for field technicians, with automated Excel report generation.',
+          'Authentication with JWT in httpOnly cookies and Argon2id; layered backend (domain, repositories, routers) with SQLAlchemy 2.0, PostgreSQL 16, and Docker.'
         ],
         github_link: 'https://github.com/sebastiansaintt/car_checking',
-        technologies: ['Python', 'FastAPI', 'PostgreSQL', 'Redis', 'React', 'TypeScript', 'Gemini AI', 'Docker'],
+        technologies: ['React', 'TypeScript', 'FastAPI', 'SQLAlchemy 2.0', 'PostgreSQL 16', 'Redis', 'PWA', 'Docker'],
         preview: previewCarInspection,
-        demoDescription: 'In-depth walkthrough of VEYRA (Vehicle Inspection PWA): authentication with HttpOnly cookies and role-based access control, technical checklist, AI voice dictation, immutable history, and Excel report export.',
+        demoDescription: 'In-depth walkthrough of VEYRA (car_checking): JWT authentication in httpOnly cookies with Argon2id, state-machine inspection workflow, offline-first PWA architecture, immutable audit log, and automated Excel reports.',
         chapters: [
-          { time: '00:00', seconds: 0, title: 'Auth & Role-Based Access', desc: 'Secure login flow with JWT HttpOnly cookies and role permissions.' },
+          { time: '00:00', seconds: 0, title: 'JWT httpOnly Auth & Argon2id', desc: 'Secure login flow with JWT in httpOnly cookies, Argon2id hashing, and role permissions.' },
           { time: '00:45', seconds: 45, title: 'Fleet & Vehicle Record Lookup', desc: 'Real-time license plate lookup and record verification.' },
-          { time: '01:30', seconds: 90, title: 'Technical Checklist & AI Voice Dictation', desc: 'Step-by-step automotive evaluation and structured voice extraction.' },
-          { time: '02:40', seconds: 160, title: 'Immutable Sub-records & History', desc: 'Recording findings without overwriting prior inspection data.' },
-          { time: '03:45', seconds: 225, title: 'Audit Trail & Document Export', desc: 'Reviewing change history and automated Excel document generation.' }
+          { time: '01:30', seconds: 90, title: 'Standardized Workflow & State Machine', desc: 'Step-by-step inspection workflow with offline-first persistence.' },
+          { time: '02:40', seconds: 160, title: 'Immutable Audit Log & Traceability', desc: 'Recording findings without overwriting prior historical inspection data.' },
+          { time: '03:45', seconds: 225, title: 'Audit Trail & Excel Reports', desc: 'Reviewing audit history and automated Excel document generation.' }
         ]
       },
       {
@@ -169,16 +171,16 @@ const messages = {
         slug: 'risk-follower',
         hasDemo: false,
         num: '03',
-        badge: 'Real-Time IoT Telemetry Pipeline',
-        title: 'Risk Follower — Real-Time Environmental IoT Telemetry Pipeline',
-        subtitle: 'Python · FastAPI · MQTT · WebSockets · PostgreSQL (Supabase) · ESP32 · Docker (2025)',
-        description: 'Continuous monitoring pipeline for CO2, temperature, and humidity during craft fermentation, transmitting telemetry from ESP32 sensors to a real-time dashboard. Features dynamic alert classification, automated email notifications, and secure role-based access.',
+        badge: 'Real-Time IoT Monitoring',
+        title: 'Risk Follower — Real-Time IoT Monitoring (CO₂, Temperature, Humidity)',
+        subtitle: 'FastAPI · MQTT · PostgreSQL · WebSockets · Docker (2025)',
+        description: 'Built a telemetry pipeline from ESP32 sensors via MQTT (HiveMQ) into PostgreSQL (Supabase), with a live WebSockets dashboard. Includes a REST API with JWT and roles (admin/operator/viewer), range validation, incident management, auditing, and health checks deployed with Docker on Render.',
         bullet_points: [
-          'Built an end-to-end data pipeline: ESP32 sensors measure CO2, temperature, and humidity in craft fermentation → database → live dashboard and export.',
-          'Created an alert engine (normal / warning / danger) that opens incidents and sends automated emails, with real-time data and role-based access.'
+          'Built a telemetry pipeline from ESP32 sensors via MQTT (HiveMQ) to PostgreSQL (Supabase), with a live dashboard over WebSockets.',
+          'REST API with JWT and role-based access (admin/operator/viewer), range validation, incident management, auditing, and health checks; deployed with Docker on Render.'
         ],
         github_link: 'https://github.com/realprodigium/risk_follower',
-        technologies: ['Python', 'FastAPI', 'MQTT', 'WebSockets', 'PostgreSQL', 'ESP32', 'Docker'],
+        technologies: ['FastAPI', 'MQTT', 'HiveMQ', 'PostgreSQL', 'Supabase', 'WebSockets', 'JWT', 'Docker', 'Render'],
         preview: '/co2bien.png'
       },
       {
@@ -214,10 +216,10 @@ const messages = {
   es: {
     name: 'Sebastián Cardona',
     fullName: 'SEBASTIAN JOSE CARDONA RAMIREZ',
-    role: 'Ingeniero y Desarrollador Backend',
-    subtitle: 'Ingeniero de Software | Ingeniero y Desarrollador Backend',
-    tagline: 'Ingeniero de Software con enfoque sólido en ingeniería y desarrollo Backend para entornos web/móvil e IoT. Profesional integral centrado en la optimización de procesos, construcción de soluciones escalables y planificación pre-código.',
-    bio: 'Ingeniero de Software con enfoque sólido en ingeniería y desarrollo Backend para entornos web/móvil e IoT. Experiencia comprobada desarrollando plataformas multi-tenant con IA, PWA offline y pipelines IoT en tiempo real.',
+    role: 'Full Stack Developer | AI Automation',
+    subtitle: 'Ingeniero de Software | Full Stack Developer & AI Automation',
+    tagline: 'Ingeniero de Software. Diseño y despliego sistemas completos: levanto requerimientos, modelo reglas de negocio y arquitectura, y construyo APIs seguras, interfaces web/PWA y agentes de IA con control determinista, listos para producción con Docker.',
+    bio: 'Full Stack Developer | AI Automation, Ingeniero de Software. Diseño y despliego sistemas completos: APIs seguras, interfaces web/PWA offline-first, pipelines IoT en tiempo real y agentes de IA con control determinista, listos para producción con Docker.',
     statusBadge: 'Auxiliar de Investigación (Desarrollo Móvil) @ UAN',
     statusBadgeDetail: 'Auxiliar de Investigación en Desarrollo Móvil (React Native)',
     locationText: 'Santa Marta, Colombia · Remoto y Relocalización',
@@ -238,10 +240,12 @@ const messages = {
     openGithub: 'Ver Repositorio en GitHub',
 
     // Capas de Stack
-    layerFrontend: 'Frontend & Móvil',
-    layerBackend: 'Backend & APIs',
+    layerLanguages: 'Lenguajes',
+    layerBackend: 'Backend y Datos',
+    layerFrontend: 'Frontend y Móvil',
+    layerAI: 'IA y Automatización',
+    layerCloud: 'DevOps y Calidad',
     layerData: 'Bases de Datos & Caché',
-    layerCloud: 'Cloud & DevOps',
     layerQuality: 'Testing & Observabilidad',
 
     catBackend: 'Backend & APIs',
@@ -264,14 +268,14 @@ const messages = {
     cmdClose: 'Cerrar',
 
     // Sección Sobre Mí (Alineada exactamente con el CV)
-    aboutP1: 'Ingeniero de Software con enfoque sólido en ingeniería y desarrollo Backend para entornos web/móvil e IoT. Profesional integral que se enfoca en la optimización de procesos, construcción de soluciones escalables y planificación pre-código.',
-    aboutP2: 'Experiencia comprobada desarrollando plataformas multi-tenant con IA e integración de canales comerciales, PWA con funciones offline para operación en campo y pipelines de telemetría IoT en tiempo real, que incluyen construcción de APIs seguras, diseño de bases de datos con ORM y despliegues automatizados mediante Docker.',
-    aboutP3: 'Actualmente me desempeño como Auxiliar de Investigación en desarrollo móvil (React Native) en la Universidad Antonio Nariño, enseñando React Native y JavaScript en sesiones de live coding y revisando interfaces bajo principios de usabilidad.',
+    aboutP1: 'Full Stack Developer | AI Automation, Ingeniero de Software. Diseño y despliego sistemas completos: levanto requerimientos, modelo reglas de negocio y arquitectura, y construyo APIs seguras, interfaces web/PWA y agentes de IA con control determinista, listos para producción con Docker.',
+    aboutP2: 'Experiencia construyendo agentes conversacionales multi-tenant para WhatsApp con compuertas deterministas y guardrails, PWAs offline-first con máquina de estados y log de auditoría inmutable, y pipelines de telemetría IoT en tiempo real sobre MQTT y WebSockets.',
+    aboutP3: 'Actualmente me desempeño como Auxiliar de Investigación en Desarrollo Móvil en la Universidad Antonio Nariño (UAN), enseñando React Native y JavaScript en sesiones de live coding y revisando interfaces con principios de usabilidad junto a código limpio y modular.',
 
     // Principios y Buenas Prácticas
-    principlesTitle: 'Enfoque Técnico y Buenas Prácticas',
-    principlesP1: 'Planificación pre-código: análisis riguroso de requerimientos antes de implementar, adoptando una arquitectura por capas clara (rutas, lógica de negocio y persistencia) para garantizar código modular y limpio.',
-    principlesP2: 'Estándares aplicados: construcción de APIs seguras, diseño y modelado de bases de datos relacionales con ORM, control de peticiones con Redis y despliegues automatizados con Docker Compose.',
+    principlesTitle: 'Ingeniería y Diseño de Sistemas',
+    principlesP1: 'Requerimientos y arquitectura primero: levantamiento de requerimientos, modelado de reglas de negocio, diagramas UML, de arquitectura y seguridad, y backends en capas (dominio, repositorios, routers) respaldados por TDD con pytest.',
+    principlesP2: 'Estándares de producción: guardrails deterministas y evaluaciones automáticas de agentes, autenticación JWT en cookies httpOnly con Argon2id, modelado relacional con SQLAlchemy 2.0 y PostgreSQL, Redis y despliegues reproducibles con Docker.',
 
     // Experiencia y Formación (Alineadas textualmente con el CV)
     experience: [
@@ -280,16 +284,16 @@ const messages = {
         title: 'Auxiliar de Investigación, Desarrollo Móvil',
         company: 'Universidad Antonio Nariño (UAN)',
         companyUrl: 'https://www.uan.edu.co/',
-        description: 'Enseño React Native y JavaScript en sesiones prácticas de live coding a grupos de 8 a 12 estudiantes. Reviso interfaces con principios de usabilidad (Apple HIG, Don Norman, Gestalt) y promuevo código limpio y modular en los proyectos de investigación.',
-        technologies: ['React Native', 'JavaScript', 'Apple HIG', 'Don Norman', 'Gestalt', 'Código Limpio & Modular']
+        description: 'Enseño React Native y JavaScript en sesiones de live coding a grupos de 8 a 12 estudiantes. Reviso interfaces con principios de usabilidad (Apple HIG, Don Norman, Gestalt) y promuevo código limpio y modular.',
+        technologies: ['React Native', 'JavaScript', 'Apple HIG', 'Don Norman', 'Gestalt', 'Código Limpio']
       },
       {
         period: 'Feb. 2022 — Jul. 2026',
-        title: 'Ingeniería de Software (Pregrado)',
-        company: 'Universidad Cooperativa de Colombia (UCC)',
+        title: 'Ingeniería de Software',
+        company: 'Universidad Cooperativa de Colombia',
         companyUrl: 'https://www.ucc.edu.co/',
-        description: 'Formación profesional en Ingeniería de Software en Santa Marta, Colombia. Énfasis en desarrollo backend, bases de datos, sistemas distribuidos, IoT y desarrollo web y móvil.',
-        technologies: ['Backend', 'PostgreSQL', 'FastAPI', 'Sistemas Distribuidos', 'IoT', 'Docker']
+        description: 'Formación profesional en Ingeniería de Software en Santa Marta, Colombia. Énfasis en levantamiento de requerimientos, reglas de negocio, diseño de sistemas, desarrollo full stack web/móvil, IoT y automatización con IA.',
+        technologies: ['Ingeniería de Software', 'Diseño de Sistemas', 'UML', 'FastAPI', 'PostgreSQL', 'Docker']
       }
     ],
 
@@ -319,29 +323,29 @@ const messages = {
         id: 1,
         slug: 'maestro',
         hasDemo: true,
-        demoBadge: 'Demo WhatsApp IA + CRM',
+        demoBadge: 'Demo Agente IA WhatsApp',
         videoKey: 'maestro',
         videoOrientation: 'portrait',
         num: '01',
-        badge: 'Asistente con IA por WhatsApp + CRM Web',
-        title: 'Maestro — Asistente de ventas con IA por WhatsApp + CRM web',
-        subtitle: 'Python · FastAPI · SQLite · React · Gemini API · Docker · pytest (2026)',
-        description: 'Automaticé la atención y cotización de viajeros por WhatsApp para varias agencias de turismo, con respuestas en corto tiempo y un CRM para que una persona tome el control cuando haga falta, o monitoree una acción. Reduce de forma importante el consumo de IA agrupando mensajes seguidos antes de procesarlos, suma transcripción de notas de voz y aísla los datos de cada agencia con pruebas automatizadas.',
+        badge: 'Asistente de IA Multi-Tenant para WhatsApp',
+        title: 'Maestro — Asistente de IA multi-tenant para ventas por WhatsApp',
+        subtitle: 'Python · FastAPI · Gemini · Docker (2026)',
+        description: 'Diseñé la arquitectura de un agente conversacional 24/7 (ES/EN) para agencias de turismo, con transcripción de notas de voz, entrega a asesor humano y compuertas deterministas de negocio con guardrails que anclan precios, políticas y datos de pago al catálogo oficial, evitando alucinaciones y fraude.',
         bullet_points: [
-          'Automaticé la atención y cotización de viajeros por WhatsApp para varias agencias de turismo, con respuestas en corto tiempo y un CRM para que una persona tome el control cuando haga falta, o monitoree una acción.',
-          'Reduje de forma importante el consumo de IA agrupando mensajes seguidos antes de procesarlos, y sumé transcripción de notas de voz.',
-          'Aislé los datos de cada agencia, protegí al bot con varias capas de seguridad y validé el sistema con pruebas automatizadas.'
+          'Diseñé la arquitectura de un agente conversacional 24/7 (ES/EN) para agencias de turismo, con transcripción de notas de voz y entrega a asesor humano.',
+          'Implementé compuertas deterministas de negocio y guardrails que anclan precios, políticas y datos de pago al catálogo oficial, evitando alucinaciones y fraude.',
+          'Aislamiento multi-tenant, agrupador de mensajes (debouncer), panel de métricas y evaluaciones automáticas; desarrollo con TDD y diagramas de casos de uso, arquitectura y seguridad.'
         ],
         github_link: 'https://github.com/sebastiansaintt/maestro',
-        technologies: ['Python', 'FastAPI', 'SQLite', 'React', 'Gemini API', 'Docker', 'pytest'],
+        technologies: ['Python', 'FastAPI', 'Gemini', 'WhatsApp API', 'Guardrails', 'Docker', 'pytest'],
         preview: '/maestro.png',
-        demoDescription: 'Demostración de Maestro (Asistente de Ventas con IA por WhatsApp + CRM Web): atención 24/7 bilingüe (ES/EN) con agrupación de mensajes y transcripción de notas de voz, protección de tarifas oficiales, detección de comprobante con pausa automática del bot, panel CRM en vivo y cierre humano en un clic.',
+        demoDescription: 'Demostración de Maestro (Asistente de IA multi-tenant para ventas por WhatsApp): agente conversacional 24/7 bilingüe (ES/EN) con debouncer y transcripción de notas de voz, compuertas deterministas y guardrails de tarifas oficiales, detección de comprobantes, panel de métricas y entrega a asesor humano.',
         chapters: [
-          { time: '00:00', seconds: 0, title: 'WhatsApp 24/7 Bilingüe y Notas de Voz', desc: 'Agrupa mensajes seguidos en español y transcribe notas de voz en inglés en simultáneo.' },
-          { time: '00:10', seconds: 10, title: 'Tarifas Oficiales y Pausa Automática', desc: 'Cuida precios verificados, recibe comprobantes de pago y pausa el bot avisando al asesor.' },
-          { time: '00:21', seconds: 21, title: 'Panel Central CRM en Vivo', desc: 'Visualiza chats activos, clientes calificados (5/5) y conversaciones esperando asesor.' },
-          { time: '00:29', seconds: 29, title: 'Ficha Lista y Cierre en un Clic', desc: 'El asesor abre la ficha ya completa y confirma la reserva directo al WhatsApp del cliente.' },
-          { time: '00:38', seconds: 38, title: 'Resumen e Impacto Operativo', desc: 'Atención 24/7 ES/EN, pagos seguros y 80% menos carga operativa.' }
+          { time: '00:00', seconds: 0, title: 'WhatsApp 24/7 Bilingüe y Notas de Voz', desc: 'Agrupa mensajes seguidos (debouncer) en español y transcribe notas de voz en inglés en simultáneo.' },
+          { time: '00:10', seconds: 10, title: 'Guardrails Deterministas y Pausa Automática', desc: 'Ancla precios y datos de pago al catálogo oficial, verifica comprobantes y entrega a asesor humano.' },
+          { time: '00:21', seconds: 21, title: 'Panel de Métricas y Cola Multi-Tenant', desc: 'Visualiza chats activos, clientes calificados (5/5) y conversaciones esperando asesor.' },
+          { time: '00:29', seconds: 29, title: 'Ficha Lista y Cierre en un Clic', desc: 'El asesor abre la ficha completa y confirma la reserva directo al WhatsApp del cliente.' },
+          { time: '00:38', seconds: 38, title: 'Resumen e Impacto Operativo', desc: 'Atención 24/7 ES/EN, control determinista sin alucinaciones y menor carga operativa.' }
         ]
       },
       {
@@ -352,25 +356,25 @@ const messages = {
         videoKey: 'car-inspection',
         videoOrientation: 'landscape',
         num: '02',
-        badge: 'App Web (PWA) Offline para Inspección Vehicular',
-        title: 'VEYRA — App web (PWA) offline para inspección vehicular',
-        subtitle: 'Python · FastAPI · PostgreSQL · Redis · React · TypeScript · Gemini AI · Docker (2026)',
-        description: 'Digitalicé una inspección técnica que se hacía en papel, con exportación automática a Excel y alertas por Gmail. Funciona sin internet y sincroniza al reconectar sin duplicar datos; el historial queda auditado y nunca se sobrescribe. Agregué dictado por voz con IA que llena el formulario hablando, con acceso seguro por roles.',
+        badge: 'PWA de Inspección Vehicular Offline-First',
+        title: 'VEYRA (car_checking) — PWA de inspección vehicular offline-first',
+        subtitle: 'React · TypeScript · FastAPI · PostgreSQL · Redis · Docker (2026)',
+        description: 'Digitalicé un formato de inspección en papel en un flujo estandarizado con máquina de estados, trazabilidad e inmutabilidad histórica mediante log de auditoría. Operación sin conexión (Service Worker, IndexedDB) para técnicos en campo, reportes automáticos en Excel y autenticación con JWT en cookies httpOnly y Argon2id.',
         bullet_points: [
-          'Digitalicé una inspección técnica que se hacía en papel, con exportación automática a Excel y alertas por Gmail.',
-          'Funciona sin internet y sincroniza al reconectar sin duplicar datos; el historial queda auditado y nunca se sobrescribe.',
-          'Agregué dictado por voz con IA que llena el formulario hablando, con acceso seguro por roles.'
+          'Digitalicé un formato de inspección en papel en un flujo estandarizado con máquina de estados, trazabilidad e inmutabilidad histórica mediante log de auditoría.',
+          'Operación sin conexión (Service Worker, IndexedDB) para técnicos en campo; reportes automáticos en Excel.',
+          'Autenticación con JWT en cookies httpOnly y Argon2id; backend en capas (dominio, repositorios, routers) con SQLAlchemy 2.0, PostgreSQL 16 y Docker.'
         ],
         github_link: 'https://github.com/sebastiansaintt/car_checking',
-        technologies: ['Python', 'FastAPI', 'PostgreSQL', 'Redis', 'React', 'TypeScript', 'Gemini AI', 'Docker'],
+        technologies: ['React', 'TypeScript', 'FastAPI', 'SQLAlchemy 2.0', 'PostgreSQL 16', 'Redis', 'PWA', 'Docker'],
         preview: previewCarInspection,
-        demoDescription: 'Demostración de VEYRA (PWA de Inspección Vehicular): autenticación con cookies HttpOnly y control de acceso por roles, checklist técnico paso a paso, dictado por voz con IA, historial inmutable y exportación a Excel.',
+        demoDescription: 'Demostración de VEYRA (car_checking): autenticación con JWT en cookies httpOnly y Argon2id, flujo estandarizado con máquina de estados, arquitectura PWA offline-first, log de auditoría inmutable y reportes automáticos en Excel.',
         chapters: [
-          { time: '00:00', seconds: 0, title: 'Autenticación & Acceso por Roles', desc: 'Acceso seguro con cookies JWT HttpOnly y permisos por rol.' },
+          { time: '00:00', seconds: 0, title: 'Autenticación JWT httpOnly y Argon2id', desc: 'Acceso seguro con cookies JWT httpOnly, Argon2id y permisos por rol.' },
           { time: '00:45', seconds: 45, title: 'Búsqueda de Placa y Vehículo', desc: 'Validación de placa colombiana y consulta de registro.' },
-          { time: '01:30', seconds: 90, title: 'Checklist Técnico & Dictado con IA', desc: 'Evaluación técnica y llenado por voz mediante Gemini.' },
-          { time: '02:40', seconds: 160, title: 'Historial Inmutable & Hallazgos', desc: 'Registro de hallazgos sin sobrescribir inspecciones previas.' },
-          { time: '03:45', seconds: 225, title: 'Auditoría & Exportación de Reportes', desc: 'Revisión del registro de cambios y exportación a Excel.' }
+          { time: '01:30', seconds: 90, title: 'Flujo Estandarizado y Máquina de Estados', desc: 'Inspección técnica paso a paso con soporte offline-first.' },
+          { time: '02:40', seconds: 160, title: 'Log de Auditoría Inmutable y Trazabilidad', desc: 'Registro de hallazgos sin sobrescribir inspecciones históricas.' },
+          { time: '03:45', seconds: 225, title: 'Auditoría y Reportes Automáticos en Excel', desc: 'Revisión del log de auditoría y generación automática de reportes en Excel.' }
         ]
       },
       {
@@ -378,16 +382,16 @@ const messages = {
         slug: 'risk-follower',
         hasDemo: false,
         num: '03',
-        badge: 'Pipeline IoT de Monitoreo Ambiental',
-        title: 'Risk Follower — Pipeline IoT de monitoreo ambiental en tiempo real',
-        subtitle: 'Python · FastAPI · MQTT · WebSockets · PostgreSQL (Supabase) · ESP32 · Docker (2025)',
-        description: 'Construí un pipeline de datos completo: sensores ESP32 miden CO₂, temperatura y humedad en fermentación artesanal → base de datos → panel en vivo y exportación. Creé un motor de alertas (normal / advertencia / peligro) que abre incidentes y envía correos automáticos, con datos en vivo y acceso por roles.',
+        badge: 'Monitoreo IoT en Tiempo Real',
+        title: 'Risk Follower — Monitoreo IoT en tiempo real (CO₂, temperatura, humedad)',
+        subtitle: 'FastAPI · MQTT · PostgreSQL · WebSockets · Docker (2025)',
+        description: 'Construí un pipeline de telemetría desde sensores ESP32 vía MQTT (HiveMQ) hacia PostgreSQL (Supabase), con dashboard en vivo por WebSockets. API REST con JWT y roles (admin/operador/visor), validación por rangos, gestión de incidentes, auditoría y health checks; desplegado con Docker en Render.',
         bullet_points: [
-          'Construí un pipeline de datos completo: sensores ESP32 miden CO₂, temperatura y humedad en fermentación artesanal → base de datos → panel en vivo y exportación.',
-          'Creé un motor de alertas (normal / advertencia / peligro) que abre incidentes y envía correos automáticos, con datos en vivo y acceso por roles.'
+          'Construí un pipeline de telemetría desde sensores ESP32 vía MQTT (HiveMQ) hacia PostgreSQL (Supabase), con dashboard en vivo por WebSockets.',
+          'API REST con JWT y roles (admin/operador/visor), validación por rangos, gestión de incidentes, auditoría y health checks; desplegado con Docker en Render.'
         ],
         github_link: 'https://github.com/realprodigium/risk_follower',
-        technologies: ['Python', 'FastAPI', 'MQTT', 'WebSockets', 'PostgreSQL', 'ESP32', 'Docker'],
+        technologies: ['FastAPI', 'MQTT', 'HiveMQ', 'PostgreSQL', 'Supabase', 'WebSockets', 'JWT', 'Docker', 'Render'],
         preview: '/co2bien.png'
       },
       {

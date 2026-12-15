@@ -4,21 +4,22 @@ import { useI18n } from 'vue-i18n'
 
 const { t } = useI18n()
 
-// Stack ordered by architectural layers as requested:
-// 1. react - tailwind | react native (Frontend & Mobile)
-// 2. fastapi - node/express (Backend & APIs)
-// 3. postgresqlORM / redis (Databases & Cache)
-// 4. gcp docker supabase git (Cloud & DevOps)
-// 5. pytest grafana (Testing & Observability)
+// Stack ordered by CV layers:
+// 1. Languages
+// 2. Backend & Data
+// 3. Frontend & Mobile
+// 4. AI & Automation
+// 5. DevOps & Quality
 const techLayers = computed(() => [
   {
-    key: 'frontend',
+    key: 'languages',
     layerNum: '01',
-    layerName: t('layerFrontend'),
+    layerName: t('layerLanguages'),
     items: [
-      { name: 'React', slug: 'react' },
-      { name: 'Tailwind CSS', slug: 'tailwindcss' },
-      { name: 'React Native', slug: 'react' }
+      { name: 'Python', slug: 'python' },
+      { name: 'JavaScript', slug: 'javascript' },
+      { name: 'TypeScript', slug: 'typescript' },
+      { name: 'SQL', slug: null }
     ]
   },
   {
@@ -28,35 +29,49 @@ const techLayers = computed(() => [
     items: [
       { name: 'FastAPI', slug: 'fastapi' },
       { name: 'Node.js', slug: 'nodedotjs' },
-      { name: 'Express', slug: 'express' }
+      { name: 'Express', slug: 'express' },
+      { name: 'SQLAlchemy', slug: 'sqlalchemy' },
+      { name: 'PostgreSQL', slug: 'postgresql' },
+      { name: 'Redis', slug: 'redis' },
+      { name: 'JWT', slug: 'jsonwebtokens' },
+      { name: 'MQTT', slug: 'mqtt' },
+      { name: 'WebSockets', slug: null }
     ]
   },
   {
-    key: 'data',
+    key: 'frontend',
     layerNum: '03',
-    layerName: t('layerData'),
+    layerName: t('layerFrontend'),
     items: [
-      { name: 'PostgreSQL (ORM)', slug: 'postgresql' },
-      { name: 'Redis', slug: 'redis' }
+      { name: 'React', slug: 'react' },
+      { name: 'React Native', slug: 'react' },
+      { name: 'Tailwind CSS', slug: 'tailwindcss' },
+      { name: 'PWA', slug: 'pwa' }
+    ]
+  },
+  {
+    key: 'ai',
+    layerNum: '04',
+    layerName: t('layerAI'),
+    items: [
+      { name: 'Gemini (LLM)', slug: 'googlegemini' },
+      { name: 'WhatsApp API', slug: 'whatsapp' },
+      { name: 'AI Agents', slug: null },
+      { name: 'Guardrails', slug: null },
+      { name: 'Agent Evals', slug: null }
     ]
   },
   {
     key: 'cloud',
-    layerNum: '04',
+    layerNum: '05',
     layerName: t('layerCloud'),
     items: [
-      { name: 'GCP', slug: 'googlecloud' },
       { name: 'Docker', slug: 'docker' },
+      { name: 'Docker Compose', slug: 'docker' },
+      { name: 'Git / GitHub', slug: 'github' },
+      { name: 'Render', slug: 'render' },
       { name: 'Supabase', slug: 'supabase' },
-      { name: 'Git', slug: 'git' }
-    ]
-  },
-  {
-    key: 'quality',
-    layerNum: '05',
-    layerName: t('layerQuality'),
-    items: [
-      { name: 'Pytest', slug: 'pytest' },
+      { name: 'pytest (TDD)', slug: 'pytest' },
       { name: 'Grafana', slug: 'grafana' }
     ]
   }
