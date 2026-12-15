@@ -9,8 +9,8 @@ const messages = {
     subtitle: 'Software Engineer | Full Stack Developer & AI Automation',
     tagline: 'Software Engineer who designs and deploys complete systems: gathering requirements, modeling business rules and architecture, and building secure APIs, web/PWA interfaces, and deterministic AI agents ready for production with Docker.',
     bio: 'Full Stack Developer | AI Automation, Software Engineer. I design and deploy complete systems: secure APIs, offline-first web/PWA interfaces, real-time IoT pipelines, and deterministic AI agents ready for production with Docker.',
-    statusBadge: 'Research Assistant (Mobile Development) @ UAN',
-    statusBadgeDetail: 'Research Assistant in Mobile Development (React Native)',
+    statusBadge: 'Open to new opportunities',
+    statusBadgeDetail: 'Available for Full Stack & AI roles',
     locationText: 'Santa Marta, Colombia · Remote & Relocation',
     email: 'scarrdona@gmail.com',
     copyEmail: 'Copy Email',
@@ -59,7 +59,7 @@ const messages = {
     // About Section (Aligned directly with CV)
     aboutP1: 'Full Stack Developer | AI Automation, Software Engineer. I design and deploy end-to-end systems: gathering requirements, modeling business rules and system architecture, and building secure APIs, web/PWA interfaces, and AI agents with deterministic control, ready for production with Docker.',
     aboutP2: 'Hands-on experience building multi-tenant conversational AI agents for WhatsApp with deterministic business gates and guardrails, offline-first PWAs with state machines and immutable audit logs, and real-time IoT telemetry pipelines over MQTT and WebSockets.',
-    aboutP3: 'Currently working as a Mobile Development Research Assistant at Universidad Antonio Nariño (UAN), teaching React Native and JavaScript in live coding sessions and reviewing interfaces using usability principles alongside clean, modular code.',
+    aboutP3: 'From August to November 2026 I worked as a Mobile Development Research Assistant at Universidad Antonio Nariño (UAN), teaching React Native and JavaScript in live coding sessions and reviewing interfaces using usability principles alongside clean, modular code.',
 
     // Technical Approach & Best Practices
     principlesTitle: 'Engineering & System Design',
@@ -69,11 +69,11 @@ const messages = {
     // Experience Items (Direct from CV)
     experience: [
       {
-        period: 'Aug 2026 — Present',
+        period: 'Aug 2026 — Nov 2026',
         title: 'Research Assistant, Mobile Development',
         company: 'Universidad Antonio Nariño (UAN)',
         companyUrl: 'https://www.uan.edu.co/',
-        description: 'Teach React Native and JavaScript in live coding sessions to groups of 8 to 12 students. Review user interfaces with usability principles (Apple HIG, Don Norman, Gestalt) and promote clean, modular code.',
+        description: 'Taught React Native and JavaScript in live coding sessions to groups of 8 to 12 students. Reviewed user interfaces with usability principles (Apple HIG, Don Norman, Gestalt) and promoted clean, modular code.',
         technologies: ['React Native', 'JavaScript', 'Apple HIG', 'Don Norman', 'Gestalt', 'Clean Code']
       },
       {
@@ -220,8 +220,8 @@ const messages = {
     subtitle: 'Ingeniero de Software | Full Stack Developer & AI Automation',
     tagline: 'Ingeniero de Software. Diseño y despliego sistemas completos: levanto requerimientos, modelo reglas de negocio y arquitectura, y construyo APIs seguras, interfaces web/PWA y agentes de IA con control determinista, listos para producción con Docker.',
     bio: 'Full Stack Developer | AI Automation, Ingeniero de Software. Diseño y despliego sistemas completos: APIs seguras, interfaces web/PWA offline-first, pipelines IoT en tiempo real y agentes de IA con control determinista, listos para producción con Docker.',
-    statusBadge: 'Auxiliar de Investigación (Desarrollo Móvil) @ UAN',
-    statusBadgeDetail: 'Auxiliar de Investigación en Desarrollo Móvil (React Native)',
+    statusBadge: 'Disponible para nuevas oportunidades',
+    statusBadgeDetail: 'Disponible para roles Full Stack e IA',
     locationText: 'Santa Marta, Colombia · Remoto y Relocalización',
     email: 'scarrdona@gmail.com',
     copyEmail: 'Copiar Correo',
@@ -270,7 +270,7 @@ const messages = {
     // Sección Sobre Mí (Alineada exactamente con el CV)
     aboutP1: 'Full Stack Developer | AI Automation, Ingeniero de Software. Diseño y despliego sistemas completos: levanto requerimientos, modelo reglas de negocio y arquitectura, y construyo APIs seguras, interfaces web/PWA y agentes de IA con control determinista, listos para producción con Docker.',
     aboutP2: 'Experiencia construyendo agentes conversacionales multi-tenant para WhatsApp con compuertas deterministas y guardrails, PWAs offline-first con máquina de estados y log de auditoría inmutable, y pipelines de telemetría IoT en tiempo real sobre MQTT y WebSockets.',
-    aboutP3: 'Actualmente me desempeño como Auxiliar de Investigación en Desarrollo Móvil en la Universidad Antonio Nariño (UAN), enseñando React Native y JavaScript en sesiones de live coding y revisando interfaces con principios de usabilidad junto a código limpio y modular.',
+    aboutP3: 'De agosto a noviembre de 2026 me desempeñé como Auxiliar de Investigación en Desarrollo Móvil en la Universidad Antonio Nariño (UAN), enseñando React Native y JavaScript en sesiones de live coding y revisando interfaces con principios de usabilidad junto a código limpio y modular.',
 
     // Principios y Buenas Prácticas
     principlesTitle: 'Ingeniería y Diseño de Sistemas',
@@ -280,11 +280,11 @@ const messages = {
     // Experiencia y Formación (Alineadas textualmente con el CV)
     experience: [
       {
-        period: 'Ago. 2026 — Actualidad',
+        period: 'Ago. 2026 — Nov. 2026',
         title: 'Auxiliar de Investigación, Desarrollo Móvil',
         company: 'Universidad Antonio Nariño (UAN)',
         companyUrl: 'https://www.uan.edu.co/',
-        description: 'Enseño React Native y JavaScript en sesiones de live coding a grupos de 8 a 12 estudiantes. Reviso interfaces con principios de usabilidad (Apple HIG, Don Norman, Gestalt) y promuevo código limpio y modular.',
+        description: 'Enseñé React Native y JavaScript en sesiones de live coding a grupos de 8 a 12 estudiantes. Revisé interfaces con principios de usabilidad (Apple HIG, Don Norman, Gestalt) y promoví código limpio y modular.',
         technologies: ['React Native', 'JavaScript', 'Apple HIG', 'Don Norman', 'Gestalt', 'Código Limpio']
       },
       {
