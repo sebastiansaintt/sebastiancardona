@@ -5,10 +5,10 @@ const messages = {
   en: {
     name: 'Sebastián Cardona',
     fullName: 'SEBASTIAN JOSE CARDONA RAMIREZ',
-    role: 'Full Stack Developer | AI Automation',
-    subtitle: 'Software Engineer | Full Stack Developer & AI Automation',
-    tagline: 'Software Engineer who designs and deploys complete systems: gathering requirements, modeling business rules and architecture, and building secure APIs, web/PWA interfaces, and deterministic AI agents ready for production with Docker.',
-    bio: 'Full Stack Developer | AI Automation, Software Engineer. I design and deploy complete systems: secure APIs, offline-first web/PWA interfaces, real-time IoT pipelines, and deterministic AI agents ready for production with Docker.',
+    role: 'Full Stack Developer & AI Implementation',
+    subtitle: 'Software Engineer | Full Stack Developer & AI Implementation',
+    tagline: 'Software Engineer who builds full stack products and implements AI in them. I design and deploy complete systems: gathering requirements, modeling business rules and architecture, and building secure APIs, web/PWA interfaces, and deterministic AI agents ready for production with Docker.',
+    bio: 'Full Stack Developer with hands-on AI implementation (LLMs, conversational agents, guardrails, and evaluations), Software Engineer. I design and deploy complete systems: secure APIs, offline-first web/PWA interfaces, real-time IoT pipelines, and deterministic AI agents ready for production with Docker.',
     statusBadge: 'Open to new opportunities',
     statusBadgeDetail: 'Available for Full Stack & AI roles',
     locationText: 'Santa Marta, Colombia · Remote & Relocation',
@@ -57,7 +57,7 @@ const messages = {
     cmdClose: 'Close',
 
     // About Section (Aligned directly with CV)
-    aboutP1: 'Full Stack Developer | AI Automation, Software Engineer. I design and deploy end-to-end systems: gathering requirements, modeling business rules and system architecture, and building secure APIs, web/PWA interfaces, and AI agents with deterministic control, ready for production with Docker.',
+    aboutP1: 'Full Stack Developer & AI Implementation, Software Engineer. Beyond full stack development, I integrate AI into real products: LLMs (Gemini), conversational agents, deterministic guardrails, and automated evaluations. I design and deploy end-to-end systems: gathering requirements, modeling business rules and system architecture, and building secure APIs, web/PWA interfaces, and AI agents with deterministic control, ready for production with Docker.',
     aboutP2: 'Hands-on experience building multi-tenant conversational AI agents for WhatsApp with deterministic business gates and guardrails, offline-first PWAs with state machines and immutable audit logs, and real-time IoT telemetry pipelines over MQTT and WebSockets.',
     aboutP3: 'From August to November 2026 I worked as a Mobile Development Research Assistant at Universidad Antonio Nariño (UAN), teaching React Native and JavaScript in live coding sessions and reviewing interfaces using usability principles alongside clean, modular code.',
 
@@ -216,10 +216,10 @@ const messages = {
   es: {
     name: 'Sebastián Cardona',
     fullName: 'SEBASTIAN JOSE CARDONA RAMIREZ',
-    role: 'Full Stack Developer | AI Automation',
-    subtitle: 'Ingeniero de Software | Full Stack Developer & AI Automation',
-    tagline: 'Ingeniero de Software. Diseño y despliego sistemas completos: levanto requerimientos, modelo reglas de negocio y arquitectura, y construyo APIs seguras, interfaces web/PWA y agentes de IA con control determinista, listos para producción con Docker.',
-    bio: 'Full Stack Developer | AI Automation, Ingeniero de Software. Diseño y despliego sistemas completos: APIs seguras, interfaces web/PWA offline-first, pipelines IoT en tiempo real y agentes de IA con control determinista, listos para producción con Docker.',
+    role: 'Full Stack Developer & Implementación de IA',
+    subtitle: 'Ingeniero de Software | Full Stack Developer & Implementación de IA',
+    tagline: 'Ingeniero de Software que construye productos full stack e implementa IA en ellos. Diseño y despliego sistemas completos: levanto requerimientos, modelo reglas de negocio y arquitectura, y construyo APIs seguras, interfaces web/PWA y agentes de IA con control determinista, listos para producción con Docker.',
+    bio: 'Full Stack Developer con implementación de IA (LLMs, agentes conversacionales, guardrails y evaluaciones), Ingeniero de Software. Diseño y despliego sistemas completos: APIs seguras, interfaces web/PWA offline-first, pipelines IoT en tiempo real y agentes de IA con control determinista, listos para producción con Docker.',
     statusBadge: 'Disponible para nuevas oportunidades',
     statusBadgeDetail: 'Disponible para roles Full Stack e IA',
     locationText: 'Santa Marta, Colombia · Remoto y Relocalización',
@@ -268,7 +268,7 @@ const messages = {
     cmdClose: 'Cerrar',
 
     // Sección Sobre Mí (Alineada exactamente con el CV)
-    aboutP1: 'Full Stack Developer | AI Automation, Ingeniero de Software. Diseño y despliego sistemas completos: levanto requerimientos, modelo reglas de negocio y arquitectura, y construyo APIs seguras, interfaces web/PWA y agentes de IA con control determinista, listos para producción con Docker.',
+    aboutP1: 'Full Stack Developer & Implementación de IA, Ingeniero de Software. Además del desarrollo full stack, integro IA en productos reales: LLMs (Gemini), agentes conversacionales, guardrails deterministas y evaluaciones automáticas. Diseño y despliego sistemas completos: levanto requerimientos, modelo reglas de negocio y arquitectura, y construyo APIs seguras, interfaces web/PWA y agentes de IA con control determinista, listos para producción con Docker.',
     aboutP2: 'Experiencia construyendo agentes conversacionales multi-tenant para WhatsApp con compuertas deterministas y guardrails, PWAs offline-first con máquina de estados y log de auditoría inmutable, y pipelines de telemetría IoT en tiempo real sobre MQTT y WebSockets.',
     aboutP3: 'De agosto a noviembre de 2026 me desempeñé como Auxiliar de Investigación en Desarrollo Móvil en la Universidad Antonio Nariño (UAN), enseñando React Native y JavaScript en sesiones de live coding y revisando interfaces con principios de usabilidad junto a código limpio y modular.',
 
