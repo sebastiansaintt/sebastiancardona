@@ -30,10 +30,6 @@ const searchQuery = ref('')
 const selectedIndex = ref(0)
 const searchInput = ref(null)
 
-const cvLinks = {
-  en: { href: '/CV_Sebastian_Cardona_EN.pdf', download: 'CV_Sebastian_Cardona_EN.pdf' },
-  es: { href: '/CV_Sebastian_Cardona_Colombia.pdf', download: 'CV_Sebastian_Cardona_Colombia.pdf' }
-}
 
 const allCommands = computed(() => [
   {
@@ -50,16 +46,10 @@ const allCommands = computed(() => [
     category: t('cmdActions'),
     items: [
       {
-        id: 'act-download-cv-en',
-        label: t('cmdDownloadCV_EN'),
+        id: 'act-view-cv',
+        label: t('viewResume'),
         icon: FileText,
-        action: () => downloadFile(cvLinks.en.href, cvLinks.en.download)
-      },
-      {
-        id: 'act-download-cv-es',
-        label: t('cmdDownloadCV_ES'),
-        icon: FileText,
-        action: () => downloadFile(cvLinks.es.href, cvLinks.es.download)
+        action: () => openCv()
       },
       {
         id: 'act-copy-email',
@@ -122,12 +112,9 @@ const scrollTo = (selector) => {
   })
 }
 
-const downloadFile = (href, downloadName) => {
+const openCv = () => {
   close()
-  const link = document.createElement('a')
-  link.href = href
-  link.download = downloadName
-  link.click()
+  window.location.href = '/cv'
 }
 
 const copyEmailToClipboard = () => {

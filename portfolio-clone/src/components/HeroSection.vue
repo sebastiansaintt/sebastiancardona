@@ -27,11 +27,6 @@ onUnmounted(() => {
   if (roleInterval) clearInterval(roleInterval)
 })
 
-const cvLink = computed(() => {
-  return locale.value === 'es'
-    ? { href: '/CV_Sebastian_Cardona_Colombia.pdf', download: 'CV_Sebastian_Cardona_Colombia.pdf' }
-    : { href: '/CV_Sebastian_Cardona_EN.pdf', download: 'CV_Sebastian_Cardona_EN.pdf' }
-})
 
 const copyEmail = () => {
   navigator.clipboard.writeText('scarrdona@gmail.com')
@@ -172,10 +167,9 @@ const copyEmail = () => {
         </a>
 
         <!-- Resume CV -->
-        <a 
-          :href="cvLink.href" 
-          :download="cvLink.download"
-          aria-label="Resume PDF" 
+        <router-link 
+          to="/cv"
+          aria-label="Resume" 
           class="flex h-9 items-center gap-1.5 rounded-lg border border-border/70 px-3 text-xs font-mono font-medium text-secondary transition-colors hover:bg-muted hover:text-foreground"
           :title="`${t('downloadCV')} (${locale.toUpperCase()})`"
         >
@@ -183,7 +177,7 @@ const copyEmail = () => {
             <path d="M213.66,82.34l-56-56A8,8,0,0,0,152,24H56A16,16,0,0,0,40,40V216a16,16,0,0,0,16,16H200a16,16,0,0,0,16-16V88A8,8,0,0,0,213.66,82.34ZM160,51.31,188.69,80H160ZM200,216H56V40h88V88a8,8,0,0,0,8,8h48V216Zm-32-80a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,136Zm0,32a8,8,0,0,1-8,8H96a8,8,0,0,1,0-16h64A8,8,0,0,1,168,168Z"/>
           </svg>
           <span>CV</span>
-        </a>
+        </router-link>
       </div>
     </div>
   </section>

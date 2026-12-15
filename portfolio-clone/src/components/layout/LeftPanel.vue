@@ -26,13 +26,6 @@ const navLinks = computed(() => [
   { id: 'activity', label: t('navActivity') }
 ])
 
-const cvHref = computed(() => {
-  return locale.value === 'es' ? '/CV_Sebastian_Cardona_Colombia.pdf' : '/CV_Sebastian_Cardona_EN.pdf'
-})
-
-const cvFileName = computed(() => {
-  return locale.value === 'es' ? 'CV_Sebastian_Cardona_Colombia.pdf' : 'CV_Sebastian_Cardona_EN.pdf'
-})
 
 const copyEmail = () => {
   navigator.clipboard.writeText('scarrdona@gmail.com')
@@ -161,19 +154,19 @@ const scrollTo = (id) => {
           </svg>
         </button>
 
-        <!-- CV Download -->
-        <a 
-          :href="cvHref" 
-          :download="cvFileName"
+        <!-- CV Viewer -->
+        <router-link 
+          to="/cv"
           class="inline-flex items-center gap-1 text-xs font-mono font-medium transition-colors hover:text-slate-200"
           :title="t('downloadCV')"
-          aria-label="Download Curriculum Vitae"
+          aria-label="View Curriculum Vitae"
         >
           <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-4" aria-hidden="true">
-            <path fill-rule="evenodd" d="M10 3a.75.75 0 01.75.75v10.638l3.96-4.158a.75.75 0 111.08 1.04l-5.25 5.5a.75.75 0 01-1.08 0l-5.25-5.5a.75.75 0 111.08-1.04l3.96 4.158V3.75A.75.75 0 0110 3z" clip-rule="evenodd"></path>
+            <path d="M10 12.5a2.5 2.5 0 100-5 2.5 2.5 0 000 5z"></path>
+            <path fill-rule="evenodd" d="M.664 10.59a1.651 1.651 0 010-1.186A10.004 10.004 0 0110 3c4.257 0 7.893 2.66 9.336 6.41.147.381.146.804 0 1.186A10.004 10.004 0 0110 17c-4.257 0-7.893-2.66-9.336-6.41zM14 10a4 4 0 11-8 0 4 4 0 018 0z" clip-rule="evenodd"></path>
           </svg>
           <span>CV</span>
-        </a>
+        </router-link>
 
         <div class="h-4 w-px bg-slate-700"></div>
 

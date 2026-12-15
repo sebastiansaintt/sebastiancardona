@@ -1,12 +1,7 @@
 <script setup>
-import { computed } from 'vue'
 import { useI18n } from 'vue-i18n'
 
-const { t, tm, locale } = useI18n()
-
-const cvHref = computed(() => {
-  return locale.value === 'es' ? '/CV_Sebastian_Cardona_Colombia.pdf' : '/CV_Sebastian_Cardona_EN.pdf'
-})
+const { t, tm } = useI18n()
 </script>
 
 <template>
@@ -78,10 +73,8 @@ const cvHref = computed(() => {
 
       <!-- View Full Resume Link -->
       <div class="mt-8">
-        <a 
-          :href="cvHref" 
-          target="_blank" 
-          rel="noreferrer noopener" 
+        <router-link 
+          to="/cv" 
           class="inline-flex items-baseline font-semibold leading-tight text-slate-200 group/link text-base hover:text-teal-300 focus-visible:text-teal-300"
           aria-label="View Full Résumé"
         >
@@ -93,7 +86,7 @@ const cvHref = computed(() => {
               </svg>
             </span>
           </span>
-        </a>
+        </router-link>
       </div>
     </div>
   </section>

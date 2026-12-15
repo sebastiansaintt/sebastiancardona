@@ -86,8 +86,9 @@ const messages = {
       }
     ],
 
-    viewResume: 'View Full Résumé (PDF)',
-    downloadCV: 'Download CV',
+    viewResume: 'View Full Résumé',
+    downloadCV: 'View CV',
+    cvTitle: 'Résumé',
 
     // Projects (Direct from CV)
     projectsHeading: 'Featured Projects',
@@ -297,8 +298,9 @@ const messages = {
       }
     ],
 
-    viewResume: 'Ver CV Completo (PDF)',
-    downloadCV: 'Descargar CV',
+    viewResume: 'Ver CV Completo',
+    downloadCV: 'Ver CV',
+    cvTitle: 'Hoja de Vida',
 
     // Proyectos (Alineados textualmente con el CV)
     projectsHeading: 'Proyectos Destacados',
