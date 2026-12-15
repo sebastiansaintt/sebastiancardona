@@ -166,40 +166,6 @@ const messages = {
           { time: '02:40', seconds: 160, title: 'Immutable Audit Log & Traceability', desc: 'Recording findings without overwriting prior historical inspection data.' },
           { time: '03:45', seconds: 225, title: 'Audit Trail & Excel Reports', desc: 'Reviewing audit history and automated Excel document generation.' }
         ]
-      },
-      {
-        id: 3,
-        slug: 'risk-follower',
-        hasDemo: false,
-        num: '03',
-        badge: 'Real-Time IoT Monitoring',
-        title: 'Risk Follower — Real-Time IoT Monitoring (CO₂, Temperature, Humidity)',
-        subtitle: 'FastAPI · MQTT · PostgreSQL · WebSockets · Docker (2025)',
-        description: 'Built a telemetry pipeline from ESP32 sensors via MQTT (HiveMQ) into PostgreSQL (Supabase), with a live WebSockets dashboard. Includes a REST API with JWT and roles (admin/operator/viewer), range validation, incident management, auditing, and health checks deployed with Docker on Render.',
-        bullet_points: [
-          'Built a telemetry pipeline from ESP32 sensors via MQTT (HiveMQ) to PostgreSQL (Supabase), with a live dashboard over WebSockets.',
-          'REST API with JWT and role-based access (admin/operator/viewer), range validation, incident management, auditing, and health checks; deployed with Docker on Render.'
-        ],
-        github_link: 'https://github.com/realprodigium/risk_follower',
-        technologies: ['FastAPI', 'MQTT', 'HiveMQ', 'PostgreSQL', 'Supabase', 'WebSockets', 'JWT', 'Docker', 'Render'],
-        preview: '/co2bien.png'
-      },
-      {
-        id: 4,
-        slug: 'lawsim-pymes',
-        hasDemo: false,
-        num: '04',
-        badge: 'Regulatory Simulation Platform',
-        title: 'LawSim Pymes — Regulatory Simulation Platform',
-        subtitle: 'FastAPI · Vue.js · OWL 2 / Protégé · SWRL · NLP · Redis (2025)',
-        description: 'Preliminary legal compliance platform for Colombian SMEs, decoupling web business operations from legal reasoning and rules inference.',
-        bullet_points: [
-          'Structured modular services decoupling UI, query handling, and rule-based logic.',
-          'Caching with Redis and secure JWT authentication for rapid query execution.'
-        ],
-        github_link: 'https://github.com/sebastiansaintt/WebDesign',
-        technologies: ['FastAPI', 'Vue.js', 'Redis', 'JWT', 'REST APIs'],
-        preview: '/lawsim.png'
       }
     ],
 
@@ -378,40 +344,6 @@ const messages = {
           { time: '02:40', seconds: 160, title: 'Log de Auditoría Inmutable y Trazabilidad', desc: 'Registro de hallazgos sin sobrescribir inspecciones históricas.' },
           { time: '03:45', seconds: 225, title: 'Auditoría y Reportes Automáticos en Excel', desc: 'Revisión del log de auditoría y generación automática de reportes en Excel.' }
         ]
-      },
-      {
-        id: 3,
-        slug: 'risk-follower',
-        hasDemo: false,
-        num: '03',
-        badge: 'Monitoreo IoT en Tiempo Real',
-        title: 'Risk Follower — Monitoreo IoT en tiempo real (CO₂, temperatura, humedad)',
-        subtitle: 'FastAPI · MQTT · PostgreSQL · WebSockets · Docker (2025)',
-        description: 'Construí un pipeline de telemetría desde sensores ESP32 vía MQTT (HiveMQ) hacia PostgreSQL (Supabase), con dashboard en vivo por WebSockets. API REST con JWT y roles (admin/operador/visor), validación por rangos, gestión de incidentes, auditoría y health checks; desplegado con Docker en Render.',
-        bullet_points: [
-          'Construí un pipeline de telemetría desde sensores ESP32 vía MQTT (HiveMQ) hacia PostgreSQL (Supabase), con dashboard en vivo por WebSockets.',
-          'API REST con JWT y roles (admin/operador/visor), validación por rangos, gestión de incidentes, auditoría y health checks; desplegado con Docker en Render.'
-        ],
-        github_link: 'https://github.com/realprodigium/risk_follower',
-        technologies: ['FastAPI', 'MQTT', 'HiveMQ', 'PostgreSQL', 'Supabase', 'WebSockets', 'JWT', 'Docker', 'Render'],
-        preview: '/co2bien.png'
-      },
-      {
-        id: 4,
-        slug: 'lawsim-pymes',
-        hasDemo: false,
-        num: '04',
-        badge: 'Simulación Regulatoria',
-        title: 'LawSim Pymes — Plataforma de Simulación Regulatoria',
-        subtitle: 'FastAPI · Vue.js · OWL 2 / Protégé · SWRL · NLP · Redis (2025)',
-        description: 'Plataforma de asesoría jurídica preliminar para PyMEs colombianas. Desacopla la lógica de negocio y las consultas web del motor de reglas e inferencia normativa.',
-        bullet_points: [
-          'Estructuración modular de servicios separando la interfaz de usuario, las consultas y el razonamiento lógico normativo.',
-          'Caché con Redis y autenticación segura con JWT para consultas rápidas.'
-        ],
-        github_link: 'https://github.com/sebastiansaintt/WebDesign',
-        technologies: ['FastAPI', 'Vue.js', 'Redis', 'JWT', 'APIs REST'],
-        preview: '/lawsim.png'
       }
     ],
 
